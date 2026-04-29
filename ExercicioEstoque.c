@@ -30,8 +30,18 @@ printf("Produto %s tem estoque %u e valor unitário é R$ %.2f\n\n", produtoB, e
 resultadoA = estoqueA > estoqueMinimoA;
 resultadoB = estoqueB > estoqueMinimoB;
 
-printf("O produto %s tem estoque mínimo? (%d)\n", produtoA, resultadoA);
-printf("O produto %s tem estoque mínimo? (%d)\n", produtoB, resultadoB);
+printf("O produto %s tem estoque mínimo? (%d) ", produtoA, resultadoA);
+    if (estoqueA > estoqueMinimoA) {
+        printf("Sim\n");
+    } else {
+        printf("Não\n");
+    }
+printf("O produto %s tem estoque mínimo? (%d) ", produtoB, resultadoB);
+    if(estoqueB > estoqueMinimoB) {
+        printf("Sim\n");
+    } else {
+        printf("Não\n");
+    }
 
 
 // comparação entre valores totais dos produtos
@@ -39,7 +49,12 @@ printf("O produto %s tem estoque mínimo? (%d)\n", produtoB, resultadoB);
 valorTotalA = estoqueA * valorA;
 valorTotalB = estoqueB * valorB;
 
-printf("\nO valor total de A (R$ %.2f) é maior que o valor toral de B (R$ %.2f)? %d\n", valorTotalA, valorTotalB, valorTotalA > valorTotalB);
+printf("\nO valor total de A (R$ %.2f) é maior que o valor toral de B (R$ %.2f)? (%d) ", valorTotalA, valorTotalB, valorTotalA > valorTotalB);
+if( valorTotalA > valorTotalB) {
+    printf("Sim\n");
+} else {
+    printf("Não\n");
+}
 
 
 return 0;
